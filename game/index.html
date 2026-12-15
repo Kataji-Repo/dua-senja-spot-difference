@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dua Senja, spot the difference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <canvas id="stage" width="1240" height="720" aria-label="Dua Senja game board: two near-identical pictures side by side. Click a difference in either picture to mark it."></canvas>
+  <nav class="controls" aria-label="Game controls">
+    <button id="btn-hint" type="button">Hint (H)</button>
+    <button id="btn-magnifier" type="button" aria-pressed="false">Magnifier (M)</button>
+    <button id="btn-pause" type="button">Pause (P)</button>
+    <button id="btn-sound" type="button" aria-pressed="true">Sound on (S)</button>
+    <button id="btn-restart" type="button">Restart (R)</button>
+  </nav>
+  <p class="how">
+    Four places painted twice at dusk, thirty-two small changes between the twins.
+    Click a difference in either picture. Wrong marks cost five seconds.
+    Keyboard: arrows move the reticle, Tab swaps picture, Enter marks,
+    H hint, M magnifier, P pause, R restart.
+  </p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

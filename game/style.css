@@ -1,0 +1,90 @@
+/* Dua Senja page: a printed postcard on a dark desk.
+   Paper cream and ink carry the frame; vermilion is the one accent,
+   saved for markers and the rule under the header. */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #22303c;
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #f3e9d2;
+}
+
+.wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 18px 20px 26px;
+}
+
+canvas#stage {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #f3e9d2;
+  border-radius: 10px;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45);
+  cursor: crosshair;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.controls button {
+  min-height: 44px;
+  padding: 10px 18px;
+  border: 2px solid #f3e9d2;
+  border-radius: 8px;
+  background: transparent;
+  color: #f3e9d2;
+  font: 700 16px Georgia, serif;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  background: #f3e9d2;
+  color: #22303c;
+}
+
+.controls button:focus-visible {
+  outline: 3px solid #e9b44c;
+  outline-offset: 2px;
+}
+
+.controls button[aria-pressed='true'] {
+  background: #17616b;
+  border-color: #17616b;
+  color: #f3e9d2;
+}
+
+.how {
+  max-width: 880px;
+  margin: 14px 2px 0;
+  font-size: 16px;
+  line-height: 1.55;
+  color: #d8c9a8;
+}
+
+@media (max-width: 720px) {
+  .wrap {
+    padding: 10px 8px 18px;
+  }
+
+  .controls button {
+    flex: 1 1 30%;
+    padding: 10px 8px;
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .controls button {
+    transition: none;
+  }
+}
